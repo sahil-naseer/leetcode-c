@@ -15,7 +15,7 @@
  *   right products : [24,12,4, 1]
  *   multiply       : [24,12,8, 6]
  *
- * Viva points:
+ * Key points:
  *  - Why not divide total by nums[i]? Not allowed, and it breaks when nums[i] == 0.
  *  - "prefix" = from the start, "suffix" = from the end.
  *  - Time: O(n) (two loops, not nested)   Space: O(1) extra (only the answer array)

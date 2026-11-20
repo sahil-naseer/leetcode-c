@@ -6,7 +6,7 @@
  *
  * Idea (simple): just return num1 + num2.
  *
- * Viva points:
+ * Key points:
  *  - A function takes inputs (parameters) and gives back one value (return).
  *  - Time: O(1)  (one step, no loop)   Space: O(1)
  */

@@ -9,7 +9,7 @@
  *   ans[0] = nums[0]
  *   ans[i] = ans[i-1] + nums[i]   (previous total + current number)
  *
- * Viva points:
+ * Key points:
  *  - We reuse the previous answer instead of adding everything again,
  *    so only ONE loop is needed.
  *  - Time: O(n)   Space: O(n) for the answer array

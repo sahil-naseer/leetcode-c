@@ -8,7 +8,7 @@
  *
  * Idea (simple): make an array of 2 doubles, fill both answers, return it.
  *
- * Viva points:
+ * Key points:
  *  - In C a function cannot return two values, so we return an ARRAY.
  *  - malloc gives memory that stays alive after the function ends
  *    (a normal local array would be destroyed when the function returns).

@@ -11,7 +11,7 @@
  *   - On each day, profit if I sell today = today's price - cheapest so far.
  *   - Keep the biggest profit.
  *
- * Viva points:
+ * Key points:
  *  - Two loops (try every buy/sell pair) would be O(n^2) and too slow
  *    for 100,000 days. One pass is enough.
  *  - Time: O(n)   Space: O(1)

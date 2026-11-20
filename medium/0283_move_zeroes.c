@@ -11,7 +11,7 @@
  *   - Walk through the array; every non-zero number is copied to nums[pos], pos++.
  *   - After the loop, fill everything from pos to the end with 0.
  *
- * Viva points:
+ * Key points:
  *  - "Two pointers": i reads, pos writes.
  *  - Order of non-zero numbers stays the same because we copy them left to right.
  *  - Time: O(n)   Space: O(1) (no extra array)

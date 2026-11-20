@@ -8,7 +8,7 @@
  * Idea (simple): pick each number, compare it with every other number,
  *   count the smaller ones.
  *
- * Viva points:
+ * Key points:
  *  - Nested loops: outer picks the number, inner compares with all others.
  *  - Time: O(n^2)  (n is at most 500 here, so this is fast enough)
  *  - Space: O(n) for the answer array

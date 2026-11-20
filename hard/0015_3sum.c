@@ -15,7 +15,7 @@
  *   4. Skip repeated values of nums[i], nums[left], nums[right] so the
  *      same triplet is not saved twice.
  *
- * Viva points:
+ * Key points:
  *  - Three loops would be O(n^3) -> too slow for n = 3000.
  *  - Sorting lets us move pointers smartly -> O(n^2).
  *  - If nums[i] > 0 we can stop: everything after it is also > 0,

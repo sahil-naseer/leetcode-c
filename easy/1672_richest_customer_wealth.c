@@ -7,7 +7,7 @@
  *
  * Idea (simple): for each row, add up the row, and remember the biggest total.
  *
- * Viva points:
+ * Key points:
  *  - 2D array = rows and columns. Outer loop = rows (customers),
  *    inner loop = columns (banks)  -> nested loops.
  *  - accountsColSize[i] = number of columns in row i.

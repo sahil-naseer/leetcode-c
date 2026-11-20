@@ -7,7 +7,7 @@
  * Idea (simple): SORT the array. After sorting, equal numbers sit next
  *   to each other, so just check neighbours: nums[i] == nums[i-1]?
  *
- * Viva points:
+ * Key points:
  *  - Why not two loops? n can be 100,000 -> 10^10 comparisons -> too slow.
  *  - qsort is C's built-in sort. It needs a compare function that says
  *    which of two numbers is smaller.

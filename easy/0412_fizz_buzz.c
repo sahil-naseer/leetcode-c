@@ -11,7 +11,7 @@
  * Idea (simple): loop from 1 to n and use if / else if.
  *   Check "divisible by 15" FIRST, otherwise 15 would wrongly print just "Fizz".
  *
- * Viva points:
+ * Key points:
  *  - % (modulus) gives the remainder. i % 3 == 0 means i is divisible by 3.
  *  - Answer is an array of strings (char**): each string gets its own memory.
  *  - sprintf writes a number into a string.

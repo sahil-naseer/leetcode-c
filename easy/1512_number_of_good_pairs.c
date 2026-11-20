@@ -8,7 +8,7 @@
  * Idea (simple): check every pair with two loops; j starts at i+1 so i < j
  *   and we never count the same pair twice.
  *
- * Viva points:
+ * Key points:
  *  - j = i + 1 is the key: it avoids comparing a number with itself
  *    and avoids counting (i,j) and (j,i) both.
  *  - Time: O(n^2)  (n <= 100, fine)   Space: O(1)

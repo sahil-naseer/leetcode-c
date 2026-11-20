@@ -8,7 +8,7 @@
  * Idea (simple): count digits by dividing by 10 until the number becomes 0.
  *   Each division removes one digit. If the count is even, add 1 to the answer.
  *
- * Viva points:
+ * Key points:
  *  - x / 10 removes the last digit (integer division): 345 -> 34 -> 3 -> 0 (3 digits)
  *  - digits % 2 == 0 means even.
  *  - Time: O(n * d)  (d = digits per number, at most 6)   Space: O(1)

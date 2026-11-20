@@ -12,7 +12,7 @@
  *   - Compare lowercase versions; if different -> false.
  *   - Move both pointers inward until they meet -> true.
  *
- * Viva points:
+ * Key points:
  *  - isalnum(c) = is c a letter or digit?  tolower(c) = lowercase version.
  *  - (unsigned char) cast is the safe way to call these ctype.h functions.
  *  - Time: O(n)   Space: O(1)

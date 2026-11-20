@@ -1,7 +1,7 @@
-# LeetCode in C: BCA First Year
+# LeetCode in C
 
-16 LeetCode problems solved in **simple C**, with comments in every file explaining
-the idea in plain words and the points to say in a viva.
+16 LeetCode problems solved in **simple, readable C**. Every file starts with a short
+comment explaining the approach in plain words and its time and space complexity.
 
 Each `.c` file is LeetCode-ready: paste the function into LeetCode with the language set to **C**.
 
@@ -26,20 +26,25 @@ Each `.c` file is LeetCode-ready: paste the function into LeetCode with the lang
 | 15 | [3Sum](hard/0015_3sum.c) | Hard | sort, fix one number, two pointers for the other two | O(n²) |
 | 238 | [Product of Array Except Self](hard/0238_product_of_array_except_self.c) | Hard | left product × right product, no division | O(n) |
 
-## Words you will be asked about in the viva
+## Techniques used
 
-- **Time complexity**: how the number of steps grows with input size `n`.
-  One loop = O(n), a loop inside a loop = O(n²), sorting = O(n log n).
-- **Space complexity**: how much extra memory is used. O(1) means no extra array.
-- **malloc**: asks for memory that stays alive after the function returns.
-  Needed whenever a function returns an array.
-- **`*returnSize`**: in C an array does not know its own length, so the function
-  writes the length into `*returnSize` for the caller.
-- **Two pointers**: two index variables moving through the array (e.g. one from
-  each end) so one loop does the job of two. Used in 283, 125 and 15.
-- **Prefix / suffix**: running result from the start / from the end. Used in 1480 and 238.
-- **`%` (modulus)**: remainder. `x % 2 == 0` means even, `x % 3 == 0` means divisible by 3.
-- **qsort**: C's built-in sort from `stdlib.h`; it needs a compare function.
+| Technique | Where | Why it helps |
+|-----------|-------|--------------|
+| Single pass | 121, 268, 1480 | Carry a running value forward instead of re-scanning, so one loop is enough |
+| Two pointers | 15, 125, 283 | Two indexes move towards each other or at different speeds, replacing a nested loop |
+| Sort first | 15, 217 | Sorting puts equal and related values next to each other, which makes them easy to find |
+| Prefix and suffix products | 238 | Combine "everything to the left" with "everything to the right" without division |
+| Maths formula | 268 | `n(n+1)/2` gives the expected total in one step |
+| Brute force (nested loops) | 1365, 1512 | Simplest correct answer when the input is small |
+
+## Notes on writing these in C
+
+- Functions that return an array allocate it with `malloc` and report its length
+  through `*returnSize`, because a C array does not carry its own size.
+- `qsort` from `stdlib.h` needs a compare function. The ones here use
+  `(x > y) - (x < y)` instead of `x - y` so very large values cannot overflow.
+- Character checks (`isalnum`, `tolower`) come from `ctype.h` and are passed an
+  `unsigned char` to stay safe for every input.
 
 ## Run the tests
 

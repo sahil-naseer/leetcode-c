@@ -8,7 +8,7 @@
  *   ans[i]     = nums[i]   (first copy)
  *   ans[i + n] = nums[i]   (second copy)
  *
- * Viva points:
+ * Key points:
  *  - One loop fills both halves at the same time.
  *  - Time: O(n)   Space: O(n)
  */
