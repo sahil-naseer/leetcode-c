@@ -1,5 +1,13 @@
 # LeetCode in C
 
+<p>
+  <img src="https://img.shields.io/badge/Language-C11-0284c7?style=flat-square&logo=c&logoColor=white&labelColor=0f172a" alt="C11" />
+  <img src="https://img.shields.io/badge/Problems-16_Solved-0f172a?style=flat-square" alt="16 Problems Solved" />
+  <img src="https://img.shields.io/badge/Complexity-Big--O_Explained-0f172a?style=flat-square" alt="Big-O Explained" />
+  <img src="https://img.shields.io/badge/Tests-Automated_Runner-059669?style=flat-square&labelColor=0f172a" alt="Automated Test Runner" />
+  <img src="https://img.shields.io/badge/License-MIT-0f172a?style=flat-square" alt="MIT License" />
+</p>
+
 16 LeetCode problems solved in **simple, readable C**. Every file starts with a short
 comment explaining the approach in plain words and its time and space complexity.
 
