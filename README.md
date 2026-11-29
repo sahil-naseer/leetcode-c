@@ -54,3 +54,7 @@ gcc -Wall -Wextra -std=c11 tests/run_tests.c -o run_tests -lm
 ```
 
 Every solution is checked against LeetCode's own examples (18 checks).
+
+## License
+
+[MIT](LICENSE)
