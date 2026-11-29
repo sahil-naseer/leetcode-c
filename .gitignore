@@ -1,2 +1,22 @@
 run_tests
 *.o
+
+# Secrets, local data and machine files
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa
+id_ed25519
+.ssh/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
