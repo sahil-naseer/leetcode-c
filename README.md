@@ -1,12 +1,16 @@
-# LeetCode in C
-
-<p>
-  <img src="https://img.shields.io/badge/Language-C11-0284c7?style=flat-square&logo=c&logoColor=white&labelColor=0f172a" alt="C11" />
-  <img src="https://img.shields.io/badge/Problems-16_Solved-0f172a?style=flat-square" alt="16 Problems Solved" />
-  <img src="https://img.shields.io/badge/Complexity-Big--O_Explained-0f172a?style=flat-square" alt="Big-O Explained" />
-  <img src="https://img.shields.io/badge/Tests-Automated_Runner-059669?style=flat-square&labelColor=0f172a" alt="Automated Test Runner" />
-  <img src="https://img.shields.io/badge/License-MIT-0f172a?style=flat-square" alt="MIT License" />
+<p align="center">
+  <img src=".github/readme/hero.svg" width="100%" alt="LeetCode in C — 16 Classic Array &amp; String Algorithms" />
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C11-5c9ce6?style=flat-square&logo=c&logoColor=white&labelColor=0b0e14" alt="C11" />
+  <img src="https://img.shields.io/badge/Problems-16_Solved-0b0e14?style=flat-square" alt="16 Problems Solved" />
+  <img src="https://img.shields.io/badge/Complexity-Big--O_Explained-0b0e14?style=flat-square" alt="Big-O Explained" />
+  <img src="https://img.shields.io/badge/Tests-16%2F16_Passing-3fb950?style=flat-square&labelColor=0b0e14" alt="16/16 Tests Passing" />
+  <img src="https://img.shields.io/badge/License-MIT-0b0e14?style=flat-square" alt="MIT License" />
+</p>
+
+# LeetCode in C
 
 16 LeetCode problems solved in **simple, readable C**. Every file starts with a short
 comment explaining the approach in plain words and its time and space complexity.
