@@ -22,7 +22,8 @@ int compareForThreeSum(const void* a, const void* b) {
 int** threeSum(int* nums, int numsSize, int* returnSize, int** returnColumnSizes) {
     qsort(nums, numsSize, sizeof(int), compareForThreeSum);
 
-    int** answer = NULL;
+    int size = 100;  /* room in the answer array */
+    int** answer = malloc(size * sizeof(int*));
     int count = 0;
 
     for (int i = 0; i < numsSize; i++) {
@@ -46,8 +47,12 @@ int** threeSum(int* nums, int numsSize, int* returnSize, int** returnColumnSizes
                 triplet[1] = nums[left];
                 triplet[2] = nums[right];
 
-                /* make room for one more triplet */
-                answer = realloc(answer, (count + 1) * sizeof(int*));
+                /* array is full: double its size */
+                if (count == size) {
+                    size = size * 2;
+                    answer = realloc(answer, size * sizeof(int*));
+                }
+
                 answer[count] = triplet;
                 count++;
 
