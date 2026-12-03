@@ -1,37 +1,33 @@
 /*
- * 125. Valid Palindrome
- * https://leetcode.com/problems/valid-palindrome/
- *
- * Question: ignore everything except letters and digits, ignore upper/lower case.
- *   Does the string read the same forwards and backwards?
- *   "A man, a plan, a canal: Panama" -> true
- *
- * Idea (simple, two pointers):
- *   - left starts at the beginning, right at the end.
- *   - Skip characters that are not letters/digits.
- *   - Compare lowercase versions; if different -> false.
- *   - Move both pointers inward until they meet -> true.
- *
- * Key points:
- *  - isalnum(c) = is c a letter or digit?  tolower(c) = lowercase version.
- *  - (unsigned char) cast is the safe way to call these ctype.h functions.
- *  - Time: O(n)   Space: O(1)
+ * 125. Valid Palindrome (Easy)
+ * Question: ignoring symbols and case, is the text same both ways?
+ * Logic: copy letters and digits into a clean string, then compare both ends.
+ * Time: O(n)   Space: O(n)
  */
-#include <stdbool.h>
 #include <ctype.h>
+#include <stdbool.h>
+#include <stdlib.h>
 #include <string.h>
 
 bool isPalindrome(char* s) {
-    int left = 0;
-    int right = (int)strlen(s) - 1;
-    while (left < right) {
-        if (!isalnum((unsigned char)s[left])) { left++; continue; }
-        if (!isalnum((unsigned char)s[right])) { right--; continue; }
-        if (tolower((unsigned char)s[left]) != tolower((unsigned char)s[right])) {
+    int length = strlen(s);
+    char* clean = malloc(length + 1);
+    int size = 0;
+
+    for (int i = 0; i < length; i++) {
+        if (isalnum(s[i])) {
+            clean[size] = tolower(s[i]);
+            size++;
+        }
+    }
+
+    for (int i = 0; i < size / 2; i++) {
+        if (clean[i] != clean[size - 1 - i]) {
+            free(clean);
             return false;
         }
-        left++;
-        right--;
     }
+
+    free(clean);
     return true;
 }

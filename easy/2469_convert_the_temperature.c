@@ -1,26 +1,17 @@
 /*
- * 2469. Convert the Temperature  (Easy)
- * https://leetcode.com/problems/convert-the-temperature/
- *
- * Question: given Celsius, return [Kelvin, Fahrenheit].
- *   Kelvin     = Celsius + 273.15
- *   Fahrenheit = Celsius * 1.80 + 32.00
- *
- * Idea (simple): make an array of 2 doubles, fill both answers, return it.
- *
- * Key points:
- *  - In C a function cannot return two values, so we return an ARRAY.
- *  - malloc gives memory that stays alive after the function ends
- *    (a normal local array would be destroyed when the function returns).
- *  - *returnSize tells LeetCode how many items the array has (2).
- *  - Time: O(1)   Space: O(1)
+ * 2469. Convert the Temperature (Easy)
+ * Question: convert Celsius to Kelvin and Fahrenheit.
+ * Logic: use the two formulas and return both in an array.
+ * Time: O(1)   Space: O(1)
  */
 #include <stdlib.h>
 
 double* convertTemperature(double celsius, int* returnSize) {
-    double* ans = (double*)malloc(2 * sizeof(double));
-    ans[0] = celsius + 273.15;          /* Kelvin */
-    ans[1] = celsius * 1.80 + 32.00;    /* Fahrenheit */
+    double* answer = malloc(2 * sizeof(double));
+
+    answer[0] = celsius + 273.15;        /* Kelvin */
+    answer[1] = celsius * 1.80 + 32.00;  /* Fahrenheit */
+
     *returnSize = 2;
-    return ans;
+    return answer;
 }
