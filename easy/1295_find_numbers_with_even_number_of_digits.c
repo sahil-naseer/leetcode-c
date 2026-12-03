@@ -1,9 +1,6 @@
-/*
- * 1295. Find Numbers with Even Number of Digits (Easy)
- * Question: count numbers that have an even number of digits.
- * Logic: divide by 10 to count digits.
- * Time: O(n * digits)   Space: O(1)
- */
+// 1295. Find Numbers with Even Number of Digits (Easy)
+// count numbers that have an even number of digits.
+
 int findNumbers(int* nums, int numsSize) {
     int count = 0;
 

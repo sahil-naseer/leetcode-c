@@ -1,9 +1,6 @@
-/*
- * 1929. Concatenation of Array (Easy)
- * Question: return the array written twice.
- * Logic: fill both halves in one loop.
- * Time: O(n)   Space: O(n)
- */
+// 1929. Concatenation of Array (Easy)
+// return the array written twice.
+
 #include <stdlib.h>
 
 int* getConcatenation(int* nums, int numsSize, int* returnSize) {

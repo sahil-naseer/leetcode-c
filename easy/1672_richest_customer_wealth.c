@@ -1,9 +1,6 @@
-/*
- * 1672. Richest Customer Wealth (Easy)
- * Question: find the largest row total.
- * Logic: add each row and remember the biggest.
- * Time: O(rows * columns)   Space: O(1)
- */
+// 1672. Richest Customer Wealth (Easy)
+// find the largest row total.
+
 int maximumWealth(int** accounts, int accountsSize, int* accountsColSize) {
     int biggest = 0;
 

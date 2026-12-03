@@ -1,9 +1,6 @@
-/*
- * 1512. Number of Good Pairs (Easy)
- * Question: count pairs i < j with equal values.
- * Logic: check every pair once.
- * Time: O(n^2)   Space: O(1)
- */
+// 1512. Number of Good Pairs (Easy)
+// count pairs i < j with equal values.
+
 int numIdenticalPairs(int* nums, int numsSize) {
     int count = 0;
 

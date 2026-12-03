@@ -1,9 +1,6 @@
-/*
- * 15. 3Sum (Medium)
- * Question: find all different triplets that add to 0.
- * Logic: sort, fix one number, move left and right to find the other two.
- * Time: O(n^2)   Space: answer array, plus what qsort uses
- */
+// 15. 3Sum (Medium)
+// find all different triplets that add to 0.
+
 #include <stdlib.h>
 
 int compareForThreeSum(const void* a, const void* b) {

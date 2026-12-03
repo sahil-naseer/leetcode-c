@@ -1,9 +1,6 @@
-/*
- * 283. Move Zeroes (Easy)
- * Question: move zeroes to the end and keep the order of others.
- * Logic: swap each non-zero number into the next front position.
- * Time: O(n)   Space: O(1)
- */
+// 283. Move Zeroes (Easy)
+// move zeroes to the end and keep the order of others.
+
 void moveZeroes(int* nums, int numsSize) {
     int position = 0;
 

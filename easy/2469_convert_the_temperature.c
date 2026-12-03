@@ -1,9 +1,6 @@
-/*
- * 2469. Convert the Temperature (Easy)
- * Question: convert Celsius to Kelvin and Fahrenheit.
- * Logic: use the two formulas and return both in an array.
- * Time: O(1)   Space: O(1)
- */
+// 2469. Convert the Temperature (Easy)
+// convert Celsius to Kelvin and Fahrenheit.
+
 #include <stdlib.h>
 
 double* convertTemperature(double celsius, int* returnSize) {

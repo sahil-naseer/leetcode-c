@@ -1,9 +1,6 @@
-/*
- * 412. Fizz Buzz (Easy)
- * Question: for 1 to n, give Fizz, Buzz, FizzBuzz or the number.
- * Logic: check 3 and 5 together first, then each one.
- * Time: O(n)   Space: O(n)
- */
+// 412. Fizz Buzz (Easy)
+// for 1 to n, give Fizz, Buzz, FizzBuzz or the number.
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

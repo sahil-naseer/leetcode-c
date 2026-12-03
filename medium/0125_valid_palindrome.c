@@ -1,9 +1,6 @@
-/*
- * 125. Valid Palindrome (Easy)
- * Question: ignoring symbols and case, is the text same both ways?
- * Logic: copy letters and digits into a clean string, then compare both ends.
- * Time: O(n)   Space: O(n)
- */
+// 125. Valid Palindrome (Easy)
+// ignoring symbols and case, is the text same both ways?
+
 #include <ctype.h>
 #include <stdbool.h>
 #include <stdlib.h>

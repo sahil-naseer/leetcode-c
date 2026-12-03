@@ -1,9 +1,6 @@
-/*
- * 217. Contains Duplicate (Easy)
- * Question: does any number appear twice?
- * Logic: sort, then compare neighbours.
- * Time: O(n log n)   Space: depends on qsort
- */
+// 217. Contains Duplicate (Easy)
+// does any number appear twice?
+
 #include <stdbool.h>
 #include <stdlib.h>
 

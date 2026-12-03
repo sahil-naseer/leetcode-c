@@ -1,9 +1,6 @@
-/*
- * 1365. How Many Numbers Are Smaller Than the Current Number (Easy)
- * Question: for each number, count the smaller numbers.
- * Logic: compare it with every number.
- * Time: O(n^2)   Space: O(n)
- */
+// 1365. How Many Numbers Are Smaller Than the Current Number (Easy)
+// for each number, count the smaller numbers.
+
 #include <stdlib.h>
 
 int* smallerNumbersThanCurrent(int* nums, int numsSize, int* returnSize) {

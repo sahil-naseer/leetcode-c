@@ -1,9 +1,6 @@
-/*
- * 121. Best Time to Buy and Sell Stock (Easy)
- * Question: buy once, sell later, find the maximum profit.
- * Logic: remember the cheapest price and the best profit.
- * Time: O(n)   Space: O(1)
- */
+// 121. Best Time to Buy and Sell Stock (Easy)
+// buy once, sell later, find the maximum profit.
+
 int maxProfit(int* prices, int pricesSize) {
     int cheapest = prices[0];
     int bestProfit = 0;

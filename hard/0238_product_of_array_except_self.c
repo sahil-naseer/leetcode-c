@@ -1,9 +1,6 @@
-/*
- * 238. Product of Array Except Self (Medium)
- * Question: product of all other numbers, without division.
- * Logic: multiply the product on the left by the product on the right.
- * Time: O(n)   Space: O(1) besides the answer
- */
+// 238. Product of Array Except Self (Medium)
+// product of all other numbers, without division.
+
 #include <stdlib.h>
 
 int* productExceptSelf(int* nums, int numsSize, int* returnSize) {
